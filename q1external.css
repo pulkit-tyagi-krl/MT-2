@@ -1,0 +1,37 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: red;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+}
+
+.item {
+    background-color: white;
+    border: 2px solid black;
+    padding: 15px;
+    margin: 10px;
+    width: 150px;
+}
+
+h3 {
+    color: brown;
+}
+
+.price {
+    color: green;
+}
+
+button {
+    background-color: orange;
+    color: white;
+    padding: 8px;
+    border: none;
+}
